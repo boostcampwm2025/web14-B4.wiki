@@ -64,7 +64,7 @@
 </li>
 </ul>
 <hr>
-<h2>📘 <strong>그라운드 룰 (Ground Rules)</strong></h2>
+<h2>📘 <strong>그라운드 룰</strong></h2>
 <h3>🕒 <strong>시간 &amp; 커뮤니케이션</strong></h3>
 <ul>
 <li>
