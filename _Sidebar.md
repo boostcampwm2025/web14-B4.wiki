@@ -1,3 +1,10 @@
+### 🧭 프로젝트 개요
+- [[🎯 팀 성장 목표|https://github.com/boostcampwm2025/web14-B4/wiki#-%ED%8C%80-%EC%84%B1%EC%9E%A5-%EB%AA%A9%ED%91%9C]]
+- [[🚀 프로젝트 목표|https://github.com/boostcampwm2025/web14-B4/wiki#-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C]]
+- [[📘 그라운드룰|https://github.com/boostcampwm2025/web14-B4/wiki#-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0]]
+- [[📅 주간 일정|https://github.com/boostcampwm2025/web14-B4/wiki#-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95]]
+---
+
 ### 📝 기획안
 - [[1️⃣ 서비스 개요|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94]]
 - [[2️⃣ 타겟 사용자|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#2%EF%B8%8F%E2%83%A3-%ED%83%80%EA%B2%9F-%EC%82%AC%EC%9A%A9%EC%9E%90]]
