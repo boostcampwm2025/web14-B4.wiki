@@ -117,7 +117,7 @@
 
 **1주차 목표: 아이디어 구상 완료**  
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/b070c86d-8667-4940-9db9-ac4287d7a6bc" />
+<img width="1000" height="868" alt="image" src="https://github.com/user-attachments/assets/54003d5c-b3eb-456d-bf66-11187f71ce52" />
 
 - 오전 회의 이후에 회의 안건에 대한 개인 아이디어 정리 후에 오후 회의 진행하는 것으로 합의  
 - 현재 프로젝트 초입이라 진행해보면서 주간일정 구체화 예정    
