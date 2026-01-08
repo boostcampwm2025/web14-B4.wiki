@@ -13,5 +13,5 @@
 - [[5️⃣ 향후 개발/개선 계획|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#5%EF%B8%8F%E2%83%A3-%ED%96%A5%ED%9B%84-%EA%B0%9C%EB%B0%9C%EA%B0%9C%EC%84%A0-%EA%B3%84%ED%9A%8D]]
 
 ## 🛠 개발자 가이드 
-- [[개발 환경 세팅|https://github.com/boostcampwm2025/web14-B4/wiki/GitHub-Actions-%EA%B8%B0%EB%B0%98-CI-CD-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C]]
-- [[CI/CD 파이프라인| ]]
+- [[🧰 개발 환경 세팅|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85]]
+- [[🚀 CI/CD 파이프라인|https://github.com/boostcampwm2025/web14-B4/wiki/GitHub-Actions-%EA%B8%B0%EB%B0%98-CI-CD-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C]]
