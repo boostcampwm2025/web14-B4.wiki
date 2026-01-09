@@ -4,7 +4,9 @@
 - [[📘 그라운드룰|https://github.com/boostcampwm2025/web14-B4/wiki#-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0]]
 - [[📅 주간 일정|https://github.com/boostcampwm2025/web14-B4/wiki#-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95]]
 ---
+### 📢 회의록
 
+---
 ### 📝 기획안
 - [[1️⃣ 서비스 개요|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94]]
 - [[2️⃣ 타겟 사용자|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#2%EF%B8%8F%E2%83%A3-%ED%83%80%EA%B2%9F-%EC%82%AC%EC%9A%A9%EC%9E%90]]
