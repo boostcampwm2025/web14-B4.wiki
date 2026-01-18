@@ -131,6 +131,10 @@
 금요일 | 랜덤 | MC 지목
 
 
+## 인프라 구조
+<img width="1164" height="769" alt="image" src="https://github.com/user-attachments/assets/808f6e28-6318-4c2a-872b-bbe16fc90df3" />
+
+
 
 </body></html><!--EndFragment-->
 </body>
