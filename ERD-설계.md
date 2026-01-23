@@ -1,6 +1,6 @@
 # ERD 설계
 
-<img width="1445" height="871" alt="스크린샷 2026-01-23 오후 5 45 50" src="https://github.com/user-attachments/assets/6b28086c-e281-4069-8994-bbb35d6042b5" />
+<img width="1429" height="865" alt="image" src="https://github.com/user-attachments/assets/4c35b56a-5a14-421e-8fa7-b941c006765e" />
 
 
 # 1. 명명 규칙 (Naming Convention)
