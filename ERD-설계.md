@@ -31,17 +31,15 @@
 
 | 번호 | 테이블명 | 설명 | 주요 용도 |
 |------|----------|------|----------|
-| 1 | TB_MAIN_QUIZ | 메인 퀴즈 | 핵심 퀴즈 문제 관리 |
-| 2 | TB_QUIZ_CATEGORY | 퀴즈 카테고리 | 퀴즈 분류 체계 |
-| 3 | TB_FOLLOW_UP_QUESTION | 꼬리 질문 | 메인 퀴즈의 후속 질문 |
-| 4 | TB_FLASHCARD | 플래시카드 | 암기용 카드 문제 |
-| 5 | TB_MULTIPLE_CHOICE | 객관식 퀴즈 | 객관식 문제 |
-| 6 | TB_MULTIPLE_CHOICE_OPTION | 객관식 선택지 | 객관식 문제의 보기 |
-| 7 | TB_QUIZ_KEYWORDS | 퀴즈 키워드 | 핵심 개념 키워드 |
-| 8 | TB_CHECKLIST_ITEM | 체크리스트 항목 | 학습 체크리스트 |
-| 9 | TB_USER | 사용자 | 사용자 정보 관리 |
-| 10 | TB_SOLVED_QUIZ | 해결한 퀴즈 | 사용자 퀴즈 풀이 기록 |
-| 11 | TB_USER_CHECKLIST_PROGRESS | 사용자 체크 진행상황 | 체크리스트 완료 현황 |
+| 1 | TB_MAIN_QUIZ | 메인 퀴즈 | 말하기 퀴즈 문제 관리 |
+| 2 | TB_QUIZ_CATEGORY | 퀴즈 카테고리 | 말하기 퀴즈 카테고리 |
+| 3 | TB_MULTIPLE_CHOICE | 객관식 퀴즈 | 객관식 문제 |
+| 4 | TB_MULTIPLE_CHOICE_OPTION | 객관식 선택지 | 객관식 문제의 보기 |
+| 5 | TB_QUIZ_KEYWORDS | 퀴즈 키워드 | 핵심 개념 키워드 |
+| 6 | TB_CHECKLIST_ITEM | 체크리스트 항목 | 퀴즈 체크리스트 문항 |
+| 7 | TB_USER | 사용자 | 사용자 정보 관리 |
+| 8 | TB_SOLVED_QUIZ | 해결한 퀴즈 | 사용자 퀴즈 풀이 기록 |
+| 9 | TB_USER_CHECKLIST_PROGRESS | 사용자 체크 진행상황 | 체크리스트 완료 현황 |
 
 ### 테이블 분류
 
