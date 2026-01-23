@@ -24,3 +24,4 @@
 - [[🧰 개발 환경 세팅|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85]]
 - [[🚀 CI/CD 파이프라인|https://github.com/boostcampwm2025/web14-B4/wiki/GitHub-Actions-%EA%B8%B0%EB%B0%98-CI-CD-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C]]
 - [[🚀 인프라 구성|https://github.com/boostcampwm2025/web14-B4/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%84%B1]]
+- [[💾 ERD 설계|https://github.com/boostcampwm2025/web14-B4/wiki/ERD-%EC%84%A4%EA%B3%84]]
