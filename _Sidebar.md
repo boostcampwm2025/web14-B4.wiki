@@ -14,7 +14,7 @@
 
 ### 👬 팀회고
 - [[📝 2주차 팀회고 | https://github.com/boostcampwm2025/web14-B4/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0]]
-- [[📝 3주차 팀회고 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0]]
+- [[📝 3주차 팀회고 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-%E2%80%90-3%EC%A3%BC%EC%B0%A8]]
 - [[📝 4주차 팀회고 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-%E2%80%90-4%EC%A3%BC%EC%B0%A8]]
 - [[📝 5주차 팀회고 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-%E2%80%90-5%EC%A3%BC%EC%B0%A8]]
 
