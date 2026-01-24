@@ -421,6 +421,7 @@ GET /quizzes?category=운영체제&difficulty=상 HTTP/1.1
 - 개요: 각 퀴즈별 체크리스트를 조회한다
 
 <details><summary>상세 내용</summary>
+
 # 설명
 
 - 사용자가 퀴즈에 답변을 진행한 뒤, 
@@ -542,6 +543,7 @@ none
 - 개요: 말하기 퀴즈와 연관된 객관식 퀴즈 내용을 조회한다.
 
 <details><summary>상세 내용</summary>
+
 # 설명
 
 - `mainQuizId`(말하기 퀴즈 ID)와 연관된 객관식 퀴즈 목록(`tb_multiple_choice`)과 각 객관식 퀴즈의 선택지 목록(`tb_multiple_choice_option`)을 조회한다.
@@ -727,6 +729,7 @@ GET /quizzes/1/multiple-choices
 - 개요: 사용자가 작성한 나의 답변 및 체크리스트, 이해도 저장
 
 <details><summary>상세 내용</summary>
+
 # 설명
 
 - 사용자가 말하기 퀴즈를 진행 후, 나의 답변 및 이해도, 체크리스트에서 체크한 항목들에 대한 데이터를 저장한다.
@@ -852,6 +855,7 @@ GET /quizzes/1/multiple-choices
 - 개요: 사용자가 선택한 중요도 내용 저장
 
 <details><summary>상세 내용</summary>
+
 # 설명
 
 - 사용자가 피드백 화면에서 중요도를 선택하면, 해당 값을 TB_SOLVED_QUIZ importance 컬럼에 저장한다.
@@ -974,6 +978,7 @@ GET /quizzes/1/multiple-choices
 - 개요: 현재 사용자가 푼 solved-quizzes를 조회한다
 
 <details><summary>상세 내용</summary>
+
 # 설명
 
 - 현재 사용자가 푼 solved-quizzes를 조회한다
@@ -1099,6 +1104,7 @@ Response
 - 개요: 현재 사용자가 푼 문제 중, 카테고리별 이해도를 조회한다.
 
 <details><summary>상세 내용</summary>
+
 # 설명
 
 - 현재 사용자가 푼 문제 중, 카테고리별 이해도를 조회한다.
@@ -1233,6 +1239,7 @@ Response
 - 개요: AI 피드백 생성
 
 <details><summary>상세 내용</summary>
+
 # 설명
 
 - 퀴즈정보, 나의 답변 및 체크리스트 결과를 기반으로 AI 피드백을 생성한다.
@@ -1385,6 +1392,7 @@ Response
 - 개요: 네이버 로그인 후 서비스 전용 Access Token과 Refresh Token을 발급
 
 <details><summary>상세 내용</summary>
+
 # 설명
 
 - 프론트엔드에서 네이버 로그인 후 받은 `Authorization Code`를 서버로 전달하여, 서비스 전용 Access Token과 Refresh Token을 발급받습니다. (회원가입이 안 된 경우 자동 회원가입 처리)
@@ -1473,6 +1481,7 @@ Response
 - 개요: Access Token가 만료되어 새로운 Access Token과 Refresh Token을 발급
 
 <details><summary>상세 내용</summary>
+
 # 설명
 
 - 만료된 Access Token을 대신하여, 가지고 있는 **Refresh Token**으로 새로운 Access Token과 Refresh Token을 발급받습니다
