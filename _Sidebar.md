@@ -4,6 +4,22 @@
 - [[📘 그라운드룰|https://github.com/boostcampwm2025/web14-B4/wiki#-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0]]
 - [[📅 주간 일정|https://github.com/boostcampwm2025/web14-B4/wiki#-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95]]
 ---
+### 📝 기획안
+- [[1️⃣ 서비스 개요|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94]]
+- [[2️⃣ 타겟 사용자|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#2%EF%B8%8F%E2%83%A3-%ED%83%80%EA%B2%9F-%EC%82%AC%EC%9A%A9%EC%9E%90]]
+- [[3️⃣ 주요 기능 정의 + 완성도 기준|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#3%EF%B8%8F%E2%83%A3-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98--%EC%99%84%EC%84%B1%EB%8F%84-%EA%B8%B0%EC%A4%80]]
+- [[4️⃣ 사용자 흐름|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#4%EF%B8%8F%E2%83%A3-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%9D%90%EB%A6%84]]
+- [[5️⃣ 향후 개발/개선 계획|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#5%EF%B8%8F%E2%83%A3-%ED%96%A5%ED%9B%84-%EA%B0%9C%EB%B0%9C%EA%B0%9C%EC%84%A0-%EA%B3%84%ED%9A%8D]]
+---
+### 🛠 개발자 가이드 
+- [[🧰 개발 환경 세팅|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85]]
+- [[🚀 CI/CD 파이프라인|https://github.com/boostcampwm2025/web14-B4/wiki/GitHub-Actions-%EA%B8%B0%EB%B0%98-CI-CD-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C]]
+- [[☁️ 인프라 구성|https://github.com/boostcampwm2025/web14-B4/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%84%B1]]
+- [[💾 ERD 설계|https://github.com/boostcampwm2025/web14-B4/wiki/ERD-%EC%84%A4%EA%B3%84]]
+- [[📄 API 명세서|https://github.com/boostcampwm2025/web14-B4/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C]]
+
+---
+
 ### 📢 회의록
 - [[1️⃣ 1주차 회의록 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%90-1%EC%A3%BC%EC%B0%A8]]
 - [[2️⃣ 2주차 회의록 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%90-2%EC%A3%BC%EC%B0%A8]]
@@ -17,18 +33,3 @@
 - [[📝 3주차 팀회고 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-%E2%80%90-3%EC%A3%BC%EC%B0%A8]]
 - [[📝 4주차 팀회고 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-%E2%80%90-4%EC%A3%BC%EC%B0%A8]]
 - [[📝 5주차 팀회고 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-%E2%80%90-5%EC%A3%BC%EC%B0%A8]]
-
----
-### 📝 기획안
-- [[1️⃣ 서비스 개요|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94]]
-- [[2️⃣ 타겟 사용자|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#2%EF%B8%8F%E2%83%A3-%ED%83%80%EA%B2%9F-%EC%82%AC%EC%9A%A9%EC%9E%90]]
-- [[3️⃣ 주요 기능 정의 + 완성도 기준|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#3%EF%B8%8F%E2%83%A3-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98--%EC%99%84%EC%84%B1%EB%8F%84-%EA%B8%B0%EC%A4%80]]
-- [[4️⃣ 사용자 흐름|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#4%EF%B8%8F%E2%83%A3-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%9D%90%EB%A6%84]]
-- [[5️⃣ 향후 개발/개선 계획|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#5%EF%B8%8F%E2%83%A3-%ED%96%A5%ED%9B%84-%EA%B0%9C%EB%B0%9C%EA%B0%9C%EC%84%A0-%EA%B3%84%ED%9A%8D]]
-
-### 🛠 개발자 가이드 
-- [[🧰 개발 환경 세팅|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85]]
-- [[🚀 CI/CD 파이프라인|https://github.com/boostcampwm2025/web14-B4/wiki/GitHub-Actions-%EA%B8%B0%EB%B0%98-CI-CD-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C]]
-- [[☁️ 인프라 구성|https://github.com/boostcampwm2025/web14-B4/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%84%B1]]
-- [[💾 ERD 설계|https://github.com/boostcampwm2025/web14-B4/wiki/ERD-%EC%84%A4%EA%B3%84]]
-- [[📄 API 명세서|https://github.com/boostcampwm2025/web14-B4/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C]]
