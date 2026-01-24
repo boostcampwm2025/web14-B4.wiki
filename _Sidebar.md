@@ -5,10 +5,10 @@
 - [[📅 주간 일정|https://github.com/boostcampwm2025/web14-B4/wiki#-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95]]
 ---
 ### 📢 회의록
-- [[1️⃣ 1주차 회의록 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#20251210-%EC%88%98]]
-- [[2️⃣ 2주차 회의록 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#20251216-%ED%99%94]]
-- [[☕ 인터미션 주간 회의록 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#20261227-%ED%86%A0]]
-- [[3️⃣ 3주차 회의록 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#20260105-%EC%9B%94]]
+- [[1️⃣ 1주차 회의록 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%90-1%EC%A3%BC%EC%B0%A8]]
+- [[2️⃣ 2주차 회의록 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%90-2%EC%A3%BC%EC%B0%A8]]
+- [[☕ 인터미션 주간 회의록 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%90-%EC%9D%B8%ED%84%B0%EB%AF%B8%EC%85%98]]
+- [[3️⃣ 3주차 회의록 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%90-3%EC%A3%BC%EC%B0%A8]]
 
 ### 👬 팀회고
 - [[📝 3주차 팀회고 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0]]
