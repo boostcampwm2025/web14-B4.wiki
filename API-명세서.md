@@ -316,6 +316,130 @@ Content-Type: application/json
 
 </details>
 
+
+## `POST /speeches/text/{mainQuizId}`
+- 개요: 말하기 연습에 대해 텍스트로 답변한 내용을 저장한다.
+
+<details><summary>상세 내용</summary>
+# 설명
+
+- 사용자가 말하기 연습 화면에서 텍스트로 답변을 제출하면, 해당 내용을 TB_SOLVED_QUIZ speech_text 컬럼에 저장한다.
+- `mainQuizId`는 라우트 파라미터로 전달받고, 사용자(`userId`)와 함께 SolvedQuiz 레코드를 생성(insert) 한다.
+
+---
+
+# 1. Request
+
+### 요청 URL
+
+- `POST` : `/speeches/text/{mainQuizId}`
+
+### 요청 헤더
+
+| 항목 | 값 |
+| --- | --- |
+| Content-Type | `application/json` |
+
+---
+
+## Path Parameter
+
+| 필드명 | 타입 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| mainQuizId | number | Y | 말하기 퀴즈 ID |
+
+---
+
+## Request Body
+
+| 필드명 | 타입 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| speechText | string | Y | 사용자가 입력한 텍스트 답변 |
+
+### 요청 예시
+
+```json
+{
+  "speechText":"HTTP와 HTTPS의 차이를 이렇게 설명할 수 있습니다..."
+}
+```
+
+---
+
+# 2. Response
+
+### data (성공 시)
+
+| 필드명 | 타입 | 설명 |
+| --- | --- | --- |
+| mainQuizId | number | 말하기 퀴즈 ID |
+| solvedQuizId | number | 생성한 푼 퀴즈 ID |
+
+---
+
+## 정상 응답 (201)
+
+```json
+{
+  "success":true,
+  "message":"성공적으로 처리했습니다.",
+  "errorCode":null,
+  "data":{
+    "mainQuizId":1
+    "solvedQuizId":1
+  }
+}
+```
+
+---
+
+## 에러 케이스
+
+### mainQuiz가 존재하지 않는 경우
+
+```json
+{
+  "success":false,
+  "message":"해당 말하기 연습을 찾을 수 없습니다.",
+  "errorCode":"MAIN_QUIZ_NOT_FOUND",
+  "data":null
+}
+```
+
+### speechText 길이가 50자 이하인 경우
+
+```json
+{
+  "success":false,
+  "message":"답변이 너무 짧습니다. 50자 이상 답변해주세요.",
+  "errorCode":"ANSWER_TOO_SHORT",
+  "data":null
+}
+```
+
+### speechText 길이가 1500자 이상 경우
+
+```json
+{
+  "success":false,
+  "message":"답변이 너무 깁니다. 1500자 이하로 답변해주세요.",
+  "errorCode":"ANSWER_TOO_LONG",
+  "data":null
+}
+```
+
+### userId가 존재하지 않는 경우
+
+```json
+{
+  "success":false,
+  "message":"해당 유저를 찾을 수 없습니다.",
+  "errorCode":"USER_NOT_FOUND",
+  "data":null
+}
+```
+</details>
+
 ---
 
 # ❔ quizzes
