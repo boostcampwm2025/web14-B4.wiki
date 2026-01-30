@@ -42,7 +42,7 @@ GitHub Repo는 박스는 소스 코드 저장소이자 자동화 워크플로우
    - 관계형 데이터베이스 시스템이다.
    - 오직 허용된 내부 네트워크(Public Subnet의 Backend 서버 등)에서만 5432 포트로 접속이 가능하다.  
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/b31ccde8-5e5a-4b74-9732-1fc0a678a38c" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/5956ab06-d6d4-4874-82a3-c970999effbc" />
 
 ## 🔄 데이터 및 트래픽 흐름 
 다이어그램에 표시된 선을 기준으로 한 실제 데이터 및 제어 흐름에 대한 설명  
