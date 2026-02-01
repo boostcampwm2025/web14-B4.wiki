@@ -34,11 +34,11 @@
 ## 3️⃣ 해결 방안
 
 ### 3-1. 브라우저/버전별 녹음 엔진 분기 (RecordRTC 조건부 도입)
-- **Safari 또는 Chrome 139 미만**: `RecordRTC`로 **WAV** 녹음
-- **그 외 최신 Chrome/Edge**: 기존 `MediaRecorder`로 **WebM** 유지
+- Safari 또는 Chrome 139 미만: `RecordRTC`로 WAV 녹음
+- 그 외 최신 Chrome/Edge: 기존 `MediaRecorder`로 WebM 유지
 - 목적:
-  - Safari **0바이트 생성** 케이스를 프론트에서 원천 차단
-  - Chrome 13x **파일 포맷 오류** 우회
+  - Safari 0바이트 생성 케이스를 프론트에서 원천 차단 후 정상 처리
+  - Chrome 13x 파일 포맷 오류 해결
   - 정상 브라우저는 기존 방식 유지로 리스크 최소화
 
 ### 3-2. 업로드 파일 정보 단일화: `audioManifest` 도입
