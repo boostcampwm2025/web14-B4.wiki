@@ -67,3 +67,6 @@
 
 ### 결론
 - 카테고리 목록의 변경이 자주 있고, 재배포 및 확장성을 고려하여 테이블을 분리하는 방식으로 설계
+
+## 3.2 tb_solved_quiz 테이블에 solvedState 컬럼 추가
+- 관련 내용은 [해당문서](https://github.com/boostcampwm2025/web14-B4/wiki/tb_solved_quiz-%ED%85%8C%EC%9D%B4%EB%B8%94%EC%97%90-solvedState-%EC%BB%AC%EB%9F%BC-%EC%B6%94%EA%B0%80)를 참고해주세요.
