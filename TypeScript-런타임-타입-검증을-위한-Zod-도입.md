@@ -8,7 +8,7 @@
 ## Context
 - TypeScript를 사용한 NestJS 프로젝트 개발 중, DB 쿼리 결과에 대한 타입 불일치 문제가 발견되었다.
 - 통계 API를 개발하는 과정에서 구현한 API의 Response 데이터를 확인하는데 다음과 같은 결과가 나타나는 것을 확인
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/09281d54-80b6-430a-8978-89f6cfa87ee0" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/09281d54-80b6-430a-8978-89f6cfa87ee0" />
 
 ### 원인 분석
 ```ts
