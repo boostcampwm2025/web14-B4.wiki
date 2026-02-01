@@ -22,6 +22,8 @@
 ---
 ### 📚 기술문서
 - [[✒️ 런타임 타입 안정성 확보를 위한 Zod 도입|https://github.com/boostcampwm2025/web14-B4/wiki/%EB%9F%B0%ED%83%80%EC%9E%84-%ED%83%80%EC%9E%85-%EC%95%88%EC%A0%95%EC%84%B1-%ED%99%95%EB%B3%B4%EB%A5%BC-%EC%9C%84%ED%95%9C-Zod-%EB%8F%84%EC%9E%85]]
+- [[✒️ 불필요한 API 호출을 줄이기 위한 캐시 도입 |https://github.com/boostcampwm2025/web14-B4/wiki/Next-%EC%BA%90%EC%8B%B1%EC%9C%BC%EB%A1%9C-API---DB-%EC%9A%94%EC%B2%AD-%ED%9A%9F%EC%88%98-%EC%A4%84%EC%9D%B4%EA%B8%B0]]
+
 ---
 
 ### 📢 회의록
