@@ -122,7 +122,7 @@ async getComprehensionStatistics(
 
 > 결과
 
-<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/b1772e3e-3aaf-48eb-8974-16c24dfdd51d" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/5279ce5a-e68b-4e04-8f1a-fe7091439e2f" />
 
 - 응답 시, 타입이 제대로 변환되어 값이 반환되는 것을 확인할 수 있음
 
