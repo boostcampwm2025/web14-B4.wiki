@@ -173,6 +173,9 @@ export const ERROR_MESSAGES = {
 - 음성 인식(STT) 처리 중 외부 서비스 오류 또는 내부 처리 실패가 발생한 경우
 </details>
 
+## `Post /speeches/stt-csr`  
+- 개요:  
+
 ## `PATCH /speeches/{mainQuizId}`
 - 개요: 유저가 수정한 녹음 텍스트를 서버에 저장한다
 
@@ -541,6 +544,9 @@ GET /quizzes?category=운영체제&difficulty=상 HTTP/1.1
 
 </details>
 
+## `GET /quizzes/categories`  
+- 
+
 ## `GET /quizzes/{mainQuizId}/checklist`
 - 개요: 각 퀴즈별 체크리스트를 조회한다
 
@@ -662,6 +668,8 @@ none
 }
 ```
 </details>
+
+## `GET /quizzes/:id`  
 
 ## `GET /quizzes/{mainQuizId}/multiple-choices`
 - 개요: 말하기 퀴즈와 연관된 객관식 퀴즈 내용을 조회한다.
@@ -1355,6 +1363,115 @@ Response
 ## 에러 케이스
 </details>
 
+## `GET users/solved-quizzes/statistics`  
+- 개요: 지금까지 푼 퀴즈에 대한 통계
+
+<details><summary>상세 내용</summary>
+
+# 설명
+
+- 현재 사용자가 푼 퀴즈의 갯수 및 진행률을 조회한다.
+
+# 1. Request
+
+### 요청 URL
+
+- `GET` : `/users/solved-quizzes/statistics`
+
+### 요청 헤더
+
+| 항목 | 값 |
+| --- | --- |
+| Content-Type |  |
+| temp | … |
+
+---
+
+## Request Body (필요 시)
+
+| 필드명 | 타입 | 필수 | 설명 |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+### 요청 예시
+
+```bash
+
+```
+
+---
+
+# 2. Response
+
+## Response Body
+
+| 필드명 | 타입 | 설명 |
+| --- | --- | --- |
+|  |  |  |
+
+---
+
+## 정상 응답 (200)
+
+```json
+{
+    "success": true,
+    "message": "성공적으로 처리되었습니다.",
+    "errorCode": null,
+    "data": {
+        "solvedData": [
+			    {
+			      category: '자료구조',
+			      solvedQuizAmount: 42,
+			      totalQuizAmount: 50,
+			      percentage: 84,
+			    },
+			    {
+			      category: '알고리즘',
+			      solvedQuizAmount: 35,
+			      totalQuizAmount: 78,
+			      percentage: 45,
+			    },
+			    {
+			      category: '운영체제',
+			      solvedQuizAmount: 38,
+			      totalQuizAmount: 50,
+			      percentage: 76,
+			    },
+			    {
+			      category: '네트워크',
+			      solvedQuizAmount: 45,
+			      totalQuizAmount: 50,
+			      percentage: 90,
+			    },
+			    {
+			      category: '데이터베이스',
+			      solvedQuizAmount: 38,
+			      totalQuizAmount: 50,
+			      percentage: 76,
+			    },
+			    {
+			      category: '소프트웨어공학',
+			      solvedQuizAmount: 32,
+			      totalQuizAmount: 50,
+			      percentage: 64,
+			    },
+			    {
+			      category: '컴퓨터구조',
+			      solvedQuizAmount: 50,
+			      totalQuizAmount: 50,
+			      percentage: 100,
+			    },
+			 ]
+    }
+}
+```
+
+---
+
+## 에러 케이스
+</details>  
+
 ---
 
 # 📢 feedback
@@ -1508,6 +1625,8 @@ Response
 ## 에러 케이스
 </details>
 
+
+## `GET feedback/:solvedQuizId`  
 ---
 
 # 👥 auth
@@ -1600,6 +1719,73 @@ Response
 네이버 측 서버 오류 또는 접근 권한 없음
 </details>
 
+## `POST /auth/login/test`  
+- 개요: 개발 서버 전용, 테스터로 로그인 및 Access Token/ Refresh Token 발급  
+
+<details><summary>상세 내용</summary>
+
+# 설명
+
+- 개발 서버 전용 로그인 기능입니다.  
+- jwt 인증 용도의 쿠키를 발급받아서, 서버 인증을 할 수 있도록 만들었습니다.  
+
+# 1. Request
+
+### 요청 URL
+
+- `POST` : `/auth/login/test`
+
+### 요청 헤더
+
+| 항목 | 값 |
+| --- | --- |
+| credentials | include |
+
+---
+
+## Request Body (필요 시)
+
+| 필드명 | 타입 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| username | string | X | 저장할 username |
+
+### 요청 예시
+
+```bash
+{
+  "username": "테스터"
+}
+```
+
+---
+
+# 2. Response
+
+## Response Body
+
+기본 반환값입니다.  
+
+---
+
+## 정상 응답 (200)
+
+```json
+{
+  "success": true,
+  "message": "성공적으로 처리되었습니다.",
+  "errorCode": null,
+  "data": {}
+}
+```  
+
+---
+
+## 에러 케이스
+
+`403 FORBIDDEN_ON_PRODUCTION` 
+
+배포 서버에서 사용할 경우 발생하는 오류입니다.
+</details>
 
 ## `POST /auth/refresh`
 - 개요: Access Token가 만료되어 새로운 Access Token과 Refresh Token을 발급
@@ -1680,3 +1866,73 @@ DB(Redis)에 저장된 토큰과 다르거나 없음
 
 토큰의 유효기간(7일)이 지남, 재로그인 필요
 </details>
+
+## `POST /auth/logout` 
+- 개요: 로그인 시 발급된 Access Token / Refresh Token 기반 인증 정보를 무효화   
+
+<details><summary>상세 내용</summary>
+
+# 설명
+
+- - 로그인 시 발급된 Access Token / Refresh Token 기반 인증 정보를 무효화하는 로그아웃 API입니다.  
+- 브라우저에 저장된 모든 인증 관련 쿠키를 삭제하고 Redis에 저장된 RT로 제거하여 재발급을 차단합니다.    
+
+# 1. Request
+
+### 요청 URL
+
+- `POST` : `/api/auth/logout`
+
+### 요청 헤더
+
+| 항목 | 값 |
+| --- | --- |
+| Content-Type | application/json |
+| Cookie | accessToken, refreshToken, username |
+
+---
+
+## Request Body (필요 시)
+로그아웃 API는 Request Body를 사용하지 않으며, 브라우저에 저장된 인증 관련 쿠키를 기반으로 동작합니다.  
+
+### 요청 예시
+
+```bash
+POST /api/auth/logout HTTP/1.1
+Host: api.example.com
+Content-Type: application/json
+Cookie: refreshToken=eyJ...
+
+POST /api/auth/logout HTTP/1.1
+Host: csbbokbbok.duckdns.org
+Content-Type: application/json
+Cookie: username=%EB%B0%95%ED%98%9C%EB%A...; 
+				refreshToken=eyJhbGciOiJIUzI1NiIsIn...;
+				accessToken=eyJhbGciOiJIUzI1NiIsIn...;
+```
+
+---
+
+# 2. Response
+
+## Response Body
+
+| 필드명 | 타입 | 설명 |
+| --- | --- | --- |
+| success | boolean | 성공 여부 |
+
+---
+
+## 정상 응답 (200)
+
+```json
+{
+  "success": true
+}
+```
+
+---
+
+## 에러 케이스
+Refresh Token이 없거나 만료된 경우에도 로그아웃은 항상 성공하도록 설계했습니다.    
+</details> 
