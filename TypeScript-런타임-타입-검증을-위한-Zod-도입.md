@@ -33,11 +33,6 @@ async getComprehensionStatistics(): Promise<ComprehensionStatistics[]> {
 - DB에서 `totalSolved: "123"` (문자열)이 와도 TypeScript는 이를 감지하지 못함
 - 런타임에 타입 불일치가 발생하여 number 대신 string이 반환됨
 
-결론적으로, 문제는 다음과 같이 정의할 수 있습니다.
-
-- TypeScript가 Promise<ComprehensionStatistics[]>로 선언해도 실제 런타임에서는 검증하지 않음
-- DB에서 totalSolved: "123" (문자열)이 와도 TypeScript는 이를 감지하지 못함
-- 런타임에 타입 불일치가 발생하여 number 대신 string이 반환됨
 
 ## 문제 해결 과정
 
