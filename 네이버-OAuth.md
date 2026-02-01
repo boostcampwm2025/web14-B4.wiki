@@ -3,11 +3,6 @@
 <img width="1000" alt="Oauth" src="https://github.com/user-attachments/assets/b8dee7c3-1b53-4701-977e-8a62db349138" />
 
 ### 1. 로그인 시작 (사용자와 프론트엔드)  
-사# 인증 흐름  
-현재 **CS 뽁뽁**에서 네이버 OAuth 로그인이 실제로 동작하는 전체 흐름을 나타내는 시퀀스 다이어그램이다.  
-<img width="1000" alt="Oauth" src="https://github.com/user-attachments/assets/b8dee7c3-1b53-4701-977e-8a62db349138" />
-
-### 1. 로그인 시작 (사용자와 프론트엔드)  
 사용자가 메인페이지에서 "네이버 로그인" 버튼을 클릭하면, OAuth 인증 흐름이 시작된다.
 OAuth 인증의 시작점이 브라우저이기 때문에 외부 OAuth 서버를 거쳐 다시 돌아오는 Redirect 요청의 신뢰성을 검증하기 위해 다음과 같은 처리를 수행한다.  
 - CSRF 공격 방지를 위한 state 값이 생성된다. 
