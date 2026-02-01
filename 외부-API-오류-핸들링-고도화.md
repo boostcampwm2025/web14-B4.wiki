@@ -4,7 +4,7 @@
   - 오류 핸들링을 어떻게 고도화 했는지
   - 외부 API 오류 로깅 유틸을 도입한 이유
   - 전역 필터가 아닌 별도의 로깅 유틸을 구현한 이유 설명
-- 관련 PR: [#134](https://github.com/boostcampwm2025/web14-B4/pull/134), [#156](https://github.com/boostcampwm2025/web14-B4/pull/156)
+- 관련 PR: [#134](https://github.com/boostcampwm2025/web14-B4/pull/134), [#156](https://github.com/boostcampwm2025/web14-B4/pull/156) 참고
 
 ---
 
@@ -66,8 +66,8 @@
 
 ## 5️⃣ 결과
 
-<img width="793" height="118" alt="image" src="https://github.com/user-attachments/assets/b59c3e58-83bf-4477-b69c-5b3da1591fdd" />
-<img width="703" height="93" alt="image" src="https://github.com/user-attachments/assets/50b2a569-4871-46c4-8855-212ed847e302" />
-
 - 외부 API 호출 후 실패시 로그로 신속하게 오류 원인 파악 가능
-- 외부 API 추가시 재사용 가능 (네이버 로그인 구현에서 재사용함)
+- 외부 API 추가시 외부 API 오류 로깅 유틸 재사용 가능 (네이버 로그인 구현에서 재사용함)
+- 외부 API 오류 로깅 예시
+  - <img width="793" height="118" alt="image" src="https://github.com/user-attachments/assets/b59c3e58-83bf-4477-b69c-5b3da1591fdd" />
+  - <img width="703" height="93" alt="image" src="https://github.com/user-attachments/assets/50b2a569-4871-46c4-8855-212ed847e302" />
