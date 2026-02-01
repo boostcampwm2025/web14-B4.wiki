@@ -120,6 +120,12 @@ async getComprehensionStatistics(
 }
 ```
 
+> 결과
+
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/b1772e3e-3aaf-48eb-8974-16c24dfdd51d" />
+
+- 응답 시, 타입이 제대로 변환되어 값이 반환되는 것을 확인할 수 있음
+
 ## 추가 학습 사항
 
 - PostgreSQL 타입 캐스팅: ::INTEGER, ::DECIMAL 등 간결한 문법 활용
