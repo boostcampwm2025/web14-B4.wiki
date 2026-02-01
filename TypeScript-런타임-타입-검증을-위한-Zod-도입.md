@@ -25,7 +25,7 @@ export class ComprehensionStatistics {
 ```ts
 async getComprehensionStatistics(): Promise<ComprehensionStatistics[]> {
   const rawResults = await this.dataSource.query(`SELECT ...`);
-  return rawResults;  // 타입은 ComprehensionStatistics[]라고 했지만... 여기서부터 타입 불일치 발생(모두 문자열로 반환되는 현상)
+  return rawResults;  // 타입은 ComprehensionStatistics[]라고 명시했지만 런타임 시 타입 불일치 발생
 }
 ```
 
