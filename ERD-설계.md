@@ -1,6 +1,6 @@
 # ERD 설계
 
-<img width="1429" height="865" alt="image" src="https://github.com/user-attachments/assets/4c35b56a-5a14-421e-8fa7-b941c006765e" />
+<img width="1432" height="846" alt="image" src="https://github.com/user-attachments/assets/f4e920bd-3daa-4ae1-9c55-d43e9a4eacbb" />
 
 
 # 1. 명명 규칙 (Naming Convention)
@@ -46,8 +46,6 @@
 #### 퀴즈 관련 테이블
 - TB_MAIN_QUIZ (메인 퀴즈)
 - TB_QUIZ_CATEGORY (카테고리)
-- TB_FOLLOW_UP_QUESTION (꼬리 질문)
-- TB_FLASHCARD (플래시카드)
 - TB_MULTIPLE_CHOICE (객관식)
 - TB_MULTIPLE_CHOICE_OPTION (객관식 선택지)
 - TB_QUIZ_KEYWORDS (키워드)
