@@ -1,19 +1,19 @@
 # 트러블슈팅: 구버전 Chrome(13x) STT 실패 + Safari 0바이트 녹음
-- 관련 PR: [#201](https://github.com/boostcampwm2025/web14-B4/pull/201)
+- 관련 PR: [#201](https://github.com/boostcampwm2025/web14-B4/pull/201) 참고
 
 ## 1️⃣ 오류 내용
 
 ### 1-1. 구버전 Chrome(13x)에서 STT 변환 실패
 
-- 관련 이슈: [#182](https://github.com/boostcampwm2025/web14-B4/issues/182)
 - 현상: 구버전 Chrome(13x)에서 녹음은 정상(재생도 가능)인데, STT 변환 요청시 CLOVA Speech가 `지원하지 않는 파일 포맷` 오류 반환
 - 특이점: 문제 버전과 정상 버전 모두 mimeType이 동일하게 `audio/webm;codecs=opus`로 보임
+- 상세 내용 및 로그는 관련 이슈 [#182](https://github.com/boostcampwm2025/web14-B4/issues/182) 참고
 
 ### 1-2. Safari에서 녹음 결과가 0바이트
 
-- 관련 이슈: [#200](https://github.com/boostcampwm2025/web14-B4/issues/200)
-- 현상: Safari에서 말하기 연습 답변 녹음 시 0바이트 파일(빈 Blob) 생성
+- 현상: Safari에서 말하기 연습 답변 녹음 시 0바이트 파일 생성
 - 특이점: Safari도 mimeType이 `audio/webm;codecs=opus` 로 보이는데도 0바이트 파일 생성
+- 상세 내용 및 로그는 관련 이슈 [#200](https://github.com/boostcampwm2025/web14-B4/issues/200) 참고
 
 ---
 
@@ -58,3 +58,4 @@
 #### 4️⃣ 결과
 - 브라우저/버전별 녹음 실패 케이스를 제거하고 STT 변환 안정성 확보
 - 추후 네이버웨일, 파이어폭스 등 다른 브라우저도 테스트하여 대응 예정
+- 세부 내용 및 상세 의사결정 방향은 관련 PR [#201](https://github.com/boostcampwm2025/web14-B4/pull/201) 참고
