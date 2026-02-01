@@ -1,5 +1,6 @@
 # TypeScript 런타임 타입 검증을 위한 Zod 도입
 
+> 작성자 : J260_지은미
 > 활용한 템플릿은 [해당 문서](https://github.com/joelparkerhenderson/architecture-decision-record/tree/main/locales/en/templates/decision-record-template-by-michael-nygard)를 참고했습니다.
 
 ## Status
