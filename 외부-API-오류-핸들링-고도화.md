@@ -70,4 +70,4 @@
 <img width="703" height="93" alt="image" src="https://github.com/user-attachments/assets/50b2a569-4871-46c4-8855-212ed847e302" />
 
 - 외부 API 호출 후 실패시 로그로 신속하게 오류 원인 파악 가능
-- 외부 API 추가시 재사용 가능 (네이버 로그인 API 구현에서 재사용함)
+- 외부 API 추가시 재사용 가능 (네이버 로그인 구현에서 재사용함)
