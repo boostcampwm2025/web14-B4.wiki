@@ -27,6 +27,7 @@
 - [[✒️ 불필요한 API 호출을 줄이기 위한 캐시 도입 |https://github.com/boostcampwm2025/web14-B4/wiki/Next-%EC%BA%90%EC%8B%B1%EC%9C%BC%EB%A1%9C-API---DB-%EC%9A%94%EC%B2%AD-%ED%9A%9F%EC%88%98-%EC%A4%84%EC%9D%B4%EA%B8%B0]]
 - [[✒️ tb_solved_quiz 테이블에 solvedState 컬럼 추가|https://github.com/boostcampwm2025/web14-B4/wiki/tb_solved_quiz-%ED%85%8C%EC%9D%B4%EB%B8%94%EC%97%90-solvedState-%EC%BB%AC%EB%9F%BC-%EC%B6%94%EA%B0%80]]
 - [[✒️ 트러블슈팅: safari/13x버전 크롬 녹음 이슈|https://github.com/boostcampwm2025/web14-B4/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85:-%EA%B5%AC%EB%B2%84%EC%A0%84-Chrome(13x)-%EB%B0%8F-Safari-%EB%85%B9%EC%9D%8C-%EC%9D%B4%EC%8A%88]]
+- [[✒️ 외부 API 오류 핸들링 고도화|https://github.com/boostcampwm2025/web14-B4/wiki/%EC%99%B8%EB%B6%80-API-%EC%98%A4%EB%A5%98-%ED%95%B8%EB%93%A4%EB%A7%81-%EA%B3%A0%EB%8F%84%ED%99%94]]
 
 ---
 
