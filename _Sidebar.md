@@ -19,6 +19,9 @@
 - [[📄 API 명세서|https://github.com/boostcampwm2025/web14-B4/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C]]
 
 ---
+### 📚 기술문서
+
+---
 
 ### 📢 회의록
 - [[1️⃣ 1주차 회의록 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%90-1%EC%A3%BC%EC%B0%A8]]
