@@ -21,7 +21,7 @@
 
 ---
 ### 📚 기술문서
-- [[✒️ 런타임 타입 안정성 확보를 위한 Zod 도입|https://github.com/boostcampwm2025/web14-B4/wiki/TypeScript-%EB%9F%B0%ED%83%80%EC%9E%84-%ED%83%80%EC%9E%85-%EA%B2%80%EC%A6%9D%EC%9D%84-%EC%9C%84%ED%95%9C-Zod-%EB%8F%84%EC%9E%85]]
+- [[✒️ 런타임 타입 안정성 확보를 위한 Zod 도입|https://github.com/boostcampwm2025/web14-B4/wiki/%EB%9F%B0%ED%83%80%EC%9E%84-%ED%83%80%EC%9E%85-%EC%95%88%EC%A0%95%EC%84%B1-%ED%99%95%EB%B3%B4%EB%A5%BC-%EC%9C%84%ED%95%9C-Zod-%EB%8F%84%EC%9E%85]]
 ---
 
 ### 📢 회의록
