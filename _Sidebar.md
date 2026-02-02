@@ -16,7 +16,7 @@
 - [[📄 API 명세서|https://github.com/boostcampwm2025/web14-B4/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C]]
 - [[👥 네이버 OAuth |https://github.com/boostcampwm2025/web14-B4/wiki/%EB%84%A4%EC%9D%B4%EB%B2%84-OAuth]]  
   - [[🔐 토큰 관리 방식|https://github.com/boostcampwm2025/web14-B4/wiki/%F0%9F%94%90-%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EC%8B%9D]]  
-- [[🎤 말하기연습 처리흐름 |https://github.com/boostcampwm2025/web14-B4/wiki/%EB%A7%90%ED%95%98%EA%B8%B0-%EC%97%B0%EC%8A%B5-%EC%B2%98%EB%A6%AC-%ED%9D%90%EB%A6%84]]
+- [[🎤 말하기연습(메인퀴즈) 처리흐름 |https://github.com/boostcampwm2025/web14-B4/wiki/%EB%A7%90%ED%95%98%EA%B8%B0-%EC%97%B0%EC%8A%B5(%EB%A9%94%EC%9D%B8-%ED%80%B4%EC%A6%88)-%EC%B2%98%EB%A6%AC-%ED%9D%90%EB%A6%84]]
 ---
 ### 📚 기술문서
 - [[✒️ 런타임 타입 안정성 확보를 위한 Zod 도입|https://github.com/boostcampwm2025/web14-B4/wiki/%EB%9F%B0%ED%83%80%EC%9E%84-%ED%83%80%EC%9E%85-%EC%95%88%EC%A0%95%EC%84%B1-%ED%99%95%EB%B3%B4%EB%A5%BC-%EC%9C%84%ED%95%9C-Zod-%EB%8F%84%EC%9E%85]]
