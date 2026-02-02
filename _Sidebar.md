@@ -14,7 +14,8 @@
 - [[🔧 시스템 아키텍처|https://github.com/boostcampwm2025/web14-B4/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98]]
 - [[💾 ERD 설계|https://github.com/boostcampwm2025/web14-B4/wiki/ERD-%EC%84%A4%EA%B3%84]]
 - [[📄 API 명세서|https://github.com/boostcampwm2025/web14-B4/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C]]
-- [[👥 네이버 OAuth |https://github.com/boostcampwm2025/web14-B4/wiki/%EB%84%A4%EC%9D%B4%EB%B2%84-OAuth]]
+- [[👥 네이버 OAuth |https://github.com/boostcampwm2025/web14-B4/wiki/%EB%84%A4%EC%9D%B4%EB%B2%84-OAuth]]  
+  - [[🔐 토큰 관리 방식|https://github.com/boostcampwm2025/web14-B4/wiki/%F0%9F%94%90-%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EC%8B%9D]]  
 - [[🎤 말하기연습 처리흐름 |https://github.com/boostcampwm2025/web14-B4/wiki/%EB%A7%90%ED%95%98%EA%B8%B0-%EC%97%B0%EC%8A%B5-%EC%B2%98%EB%A6%AC-%ED%9D%90%EB%A6%84]]
 ---
 ### 📚 기술문서
