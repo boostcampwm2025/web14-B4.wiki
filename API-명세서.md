@@ -173,9 +173,6 @@ export const ERROR_MESSAGES = {
 - 음성 인식(STT) 처리 중 외부 서비스 오류 또는 내부 처리 실패가 발생한 경우
 </details>
 
-## `Post /speeches/stt-csr`  
-- 개요:  
-
 ## `PATCH /speeches/{mainQuizId}`
 - 개요: 유저가 수정한 녹음 텍스트를 서버에 저장한다
 
