@@ -2,9 +2,9 @@
 - [[🎯 주요 기능 소개|https://github.com/boostcampwm2025/web14-B4/wiki#-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C]]
 - [[🚀 실행 방법|https://github.com/boostcampwm2025/web14-B4/wiki#-run-dev-environment]]
 - [[🎯 팀 성장 목표|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EC%9A%94#-%ED%8C%80-%EC%84%B1%EC%9E%A5-%EB%AA%A9%ED%91%9C]]
-- [[🚀 프로젝트 목표|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EC%9A%94#-%ED%8C%80-%EC%84%B1%EC%9E%A5-%EB%AA%A9%ED%91%9C]]
-- [[📘 그라운드룰|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EC%9A%94#-%ED%8C%80-%EC%84%B1%EC%9E%A5-%EB%AA%A9%ED%91%9C]]
-- [[📅 주간 일정|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EC%9A%94#-%ED%8C%80-%EC%84%B1%EC%9E%A5-%EB%AA%A9%ED%91%9C]]
+- [[🚀 프로젝트 목표|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EC%9A%94#-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0]]
+- [[📘 그라운드룰|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EC%9A%94#-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0]]
+- [[📅 주간 일정|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EC%9A%94#-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95]]
 - [[📝 기획안|https://github.com/boostcampwm2025/web14-B4/wiki/01.-%EA%B8%B0%ED%9A%8D%EC%95%88#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EC%9A%94]]
 ---
 ### 🛠 개발자 가이드 
