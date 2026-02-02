@@ -1,4 +1,3 @@
-# 트러블슈팅: 구버전 Chrome(13x) STT 실패 + Safari 0바이트 녹음
 - 관련 PR: [#201](https://github.com/boostcampwm2025/web14-B4/pull/201) 참고
 
 ## 1️⃣ 오류 내용
