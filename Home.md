@@ -1,7 +1,7 @@
 ## 외우는 CS 공부는 이제 그만
 “진짜 내 지식”으로 만드는 CS 개념 학습 서비스, **CS 뽁뽁**
 
-<img width="1600" height="400" alt="image" src="https://github.com/user-attachments/assets/9e7cf827-352d-4dc9-afe0-06f5791c6022" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/9e7cf827-352d-4dc9-afe0-06f5791c6022" />
 
 
 ### CS 뽁뽁이 뭔가요?
@@ -36,7 +36,7 @@
 
 ## ☁ Infra Architecture
 
-<img width="1257" height="837" alt="infra-architecture" src="https://github.com/user-attachments/assets/7e71c949-b867-4503-9848-bfa1cfa77396" />
+<img width="1000" alt="infra-architecture" src="https://github.com/user-attachments/assets/7e71c949-b867-4503-9848-bfa1cfa77396" />
 
 
 ---
