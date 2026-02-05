@@ -1,6 +1,6 @@
 ## 🤓CS 뽁뽁 위키🤓  
 ### 🧭 프로젝트 개요
-- [[🎯 주요 기능 소개|https://github.com/boostcampwm2025/web14-B4/wiki#-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C]]
+- [[🎯 주요 기능 소개|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C]]
 - [[🚀 실행 방법|https://github.com/boostcampwm2025/web14-B4/wiki/%EC%8B%A4%ED%96%89%EB%B0%A9%EB%B2%95]]
 - [[🎯 팀 성장 목표|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EC%9A%94#-%ED%8C%80-%EC%84%B1%EC%9E%A5-%EB%AA%A9%ED%91%9C]]
 - [[🚀 프로젝트 목표|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EC%9A%94#-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C]]
