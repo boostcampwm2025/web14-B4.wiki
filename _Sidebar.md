@@ -26,7 +26,7 @@
 - [[✒️ 트러블슈팅: safari/13x버전 크롬 녹음 이슈|https://github.com/boostcampwm2025/web14-B4/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85:-%EA%B5%AC%EB%B2%84%EC%A0%84-Chrome(13x)-%EB%B0%8F-Safari-%EB%85%B9%EC%9D%8C-%EC%9D%B4%EC%8A%88]]
 - [[✒️ 외부 API 오류 핸들링 고도화|https://github.com/boostcampwm2025/web14-B4/wiki/%EC%99%B8%EB%B6%80-API-%EC%98%A4%EB%A5%98-%ED%95%B8%EB%93%A4%EB%A7%81-%EA%B3%A0%EB%8F%84%ED%99%94]]
 - [[✒️ Pagination(Offset vs Cursor)|https://github.com/boostcampwm2025/web14-B4/wiki/%5B%EA%B0%9C%EB%85%90%EC%A0%95%EB%A6%AC%5D-Pagination(Offset-vs-Cursor)]]
-
+- [[✒️ Guard & Decorator를 활용한 유연한 인증 아키텍처 설계 |https://github.com/boostcampwm2025/web14-B4/wiki/Guard-&-Decorator%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%9C%A0%EC%97%B0%ED%95%9C-%EC%9D%B8%EC%A6%9D-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84]]
 ---
 
 ### 📢 회의록
