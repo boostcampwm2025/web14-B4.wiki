@@ -45,6 +45,7 @@ CS 뽁뽁을 함께 기획하고 개발하며 서로의 “Why”를 끊임없�
 | <img src="https://github.com/sw-dev-j.png" width="120"/> | <img src="https://github.com/mangoooooo1.png" width="120"/> | <img src="https://github.com/Standard-Chan.png" width="120"/> | <img src="https://github.com/jum0624.png" width="120"/> |
 |         [@sw-dev-j](https://github.com/sw-dev-j)         |       [@mangoooooo1](https://github.com/mangoooooo1)        |      [@Standard-Chan](https://github.com/Standard-Chan)       |         [@jum0624](https://github.com/jum0624)          |
 
+<br /> 
 ## 🍂 우리가 함께 고민한 순간들
 
 ### 첫 아이스브레이킹  
