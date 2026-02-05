@@ -1,6 +1,6 @@
 # 🫧 CS 뽁뽁: 단순한 암기를 넘어, 설명할 수 있는 지식으로
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/9e7cf827-352d-4dc9-afe0-06f5791c6022" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9e7cf827-352d-4dc9-afe0-06f5791c6022" />
 
 ### 네이버 부스트캠프 10기 WEB 14팀(B4팀)의 Wiki에 오신 것을 환영합니다!  
 
