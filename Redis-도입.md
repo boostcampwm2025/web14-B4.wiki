@@ -154,7 +154,7 @@ maxmemory 1gb
 maxmemory-policy allkeys-lru
 ```
 
-DB 서버의 총 메모리가 4GB였고, MySQL과 공유하는 환경이므로 팀원들과 논의해서 Redis에 1GB까지만 허용하기로 했다. `allkeys-lru` 정책은 메모리가 가득 차면 가장 오랫동안 사용되지 않은 키부터 삭제하는 방식이다.  
+DB 서버의 총 메모리가 4GB였고, PostgreSQL과 공유하는 환경이므로 팀원들과 논의해서 Redis에 1GB까지만 허용하기로 했다. `allkeys-lru` 정책은 메모리가 가득 차면 가장 오랫동안 사용되지 않은 키부터 삭제하는 방식이다.  
 
 우리 RT의 TTL이 7일이고, 활성 사용자 수를 고려하면 1GB로 충분하다. RT 하나의 크기는 JWT 문자열 기준 수백 바이트 수준이므로, 1GB면 수백만 개의 RT를 저장할 수 있다.  
 
