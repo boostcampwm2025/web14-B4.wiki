@@ -542,7 +542,85 @@ GET /quizzes?category=운영체제&difficulty=상 HTTP/1.1
 </details>
 
 ## `GET /quizzes/categories`  
-- 
+- 개요 : 전체 카테고리를 조회한다.
+
+<details><summary>상세 내용</summary>
+
+# 설명
+
+- 전체 카테고리 조회
+
+# 1. Request
+
+### 요청 URL
+
+- `GET` : `/categories`
+
+### 요청 헤더
+
+| 항목 | 값 |
+| --- | --- |
+| Content-Type | `application/json` |
+
+---
+
+## Request Body (필요 시)
+
+| 필드명 | 타입 | 필수 | 설명 |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+### 요청 예시
+
+```bash
+GET /quizzes/categories
+```
+
+---
+
+# 2. Response
+
+## Response Body
+
+| 필드명 | 타입 | 설명 |
+| --- | --- | --- |
+| quizCategoryId | number | 퀴즈 카테고리 ID |
+| name | string | 카테고리명 |
+
+---
+
+## 정상 응답 (200)
+
+```json
+{
+    "success": true,
+    "message": "성공적으로 처리되었습니다.",
+    "errorCode": null,
+    "data": [
+        {
+            "quizCategoryId": "1",
+            "name": "네트워크"
+        },
+        {
+            "quizCategoryId": "2",
+            "name": "운영체제"
+        },
+        {
+            "quizCategoryId": "3",
+            "name": "데이터베이스"
+        },
+        {
+            "quizCategoryId": "4",
+            "name": "컴퓨터구조"
+        },
+        {
+            "quizCategoryId": "5",
+            "name": "자료구조"
+        }
+    ]
+}
+```
+</details>
 
 ## `GET /quizzes/{mainQuizId}/checklist`
 - 개요: 각 퀴즈별 체크리스트를 조회한다
@@ -662,6 +740,110 @@ none
     "message": "해당 퀴즈에 대한 체크리스트가 존재하지 않습니다.",
     "error": "Not Found",
     "statusCode": 404
+}
+```
+</details>
+
+## `GET /quizzes/aggregations`
+
+- 개요: 카테고리별 퀴즈 갯수 조회한다.
+
+
+<details><summary>상세 내용</summary>
+
+## 설명
+
+- 카테고리별 퀴즈 갯수 조회
+
+# 1. Request
+
+## 요청 URL
+
+- `GET` : `/aggregations`
+
+## 요청 헤더
+
+| 항목 | 값 |
+| --- | --- |
+| Content-Type | application/json |
+
+---
+
+## Path Parameter
+
+| 필드명 | 타입 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| difficulty | string | N | 난이도(상,중,하) |
+
+### 요청 예시
+
+```bash
+GET /quizzes/aggregations?difficulty=상
+```
+
+---
+
+# 2. Response
+
+## Response Body
+
+| 필드명 | 타입 | 설명 |
+| --- | --- | --- |
+| categories |  | 카테고리별 퀴즈 갯수 리스트 |
+| name | string | 카테고리명 |
+| count | number | 퀴즈 갯수 |
+
+---
+
+## 정상 응답 (200)
+
+```json
+{
+    "success": true,
+    "message": "성공적으로 처리되었습니다.",
+    "errorCode": null,
+    "data": {
+        "categories": [
+            {
+                "name": "데이터베이스",
+                "count": 12
+            },
+            {
+                "name": "네트워크",
+                "count": 15
+            },
+            {
+                "name": "운영체제",
+                "count": 12
+            },
+            {
+                "name": "자료구조",
+                "count": 3
+            },
+            {
+                "name": "컴퓨터구조",
+                "count": 4
+            }
+        ],
+        "total": 46
+    }
+}
+```
+
+---
+
+## 에러 케이스
+
+### 파라미터 입력 오류
+
+```json
+{
+    "success": false,
+    "message": "요청 데이터 형식이 올바르지 않습니다.",
+    "errorCode": "VALIDATION_FAILED",
+    "data": [
+        "difficulty must be one of the following values: 상, 중, 하"
+    ]
 }
 ```
 </details>
