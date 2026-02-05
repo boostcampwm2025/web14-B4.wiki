@@ -15,8 +15,7 @@
 - [[🔧 시스템 아키텍처|https://github.com/boostcampwm2025/web14-B4/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98]]
 - [[💾 ERD 설계|https://github.com/boostcampwm2025/web14-B4/wiki/ERD-%EC%84%A4%EA%B3%84]]
 - [[📄 API 명세서|https://github.com/boostcampwm2025/web14-B4/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C]]
-- [[👥 네이버 OAuth |https://github.com/boostcampwm2025/web14-B4/wiki/%EB%84%A4%EC%9D%B4%EB%B2%84-OAuth]]  
-  - [[🔐 토큰 관리 방식|https://github.com/boostcampwm2025/web14-B4/wiki/%F0%9F%94%90-%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EC%8B%9D]]  
+- [[👥 네이버 OAuth |https://github.com/boostcampwm2025/web14-B4/wiki/%EB%84%A4%EC%9D%B4%EB%B2%84-OAuth]]   
 - [[🎤 말하기연습(메인퀴즈) 처리 흐름 |https://github.com/boostcampwm2025/web14-B4/wiki/%EB%A7%90%ED%95%98%EA%B8%B0-%EC%97%B0%EC%8A%B5(%EB%A9%94%EC%9D%B8-%ED%80%B4%EC%A6%88)-%EC%B2%98%EB%A6%AC-%ED%9D%90%EB%A6%84]]
 ---
 ### 📚 기술문서
@@ -26,6 +25,7 @@
 - [[✒️ 트러블슈팅: safari/13x버전 크롬 녹음 이슈|https://github.com/boostcampwm2025/web14-B4/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85:-%EA%B5%AC%EB%B2%84%EC%A0%84-Chrome(13x)-%EB%B0%8F-Safari-%EB%85%B9%EC%9D%8C-%EC%9D%B4%EC%8A%88]]
 - [[✒️ 외부 API 오류 핸들링 고도화|https://github.com/boostcampwm2025/web14-B4/wiki/%EC%99%B8%EB%B6%80-API-%EC%98%A4%EB%A5%98-%ED%95%B8%EB%93%A4%EB%A7%81-%EA%B3%A0%EB%8F%84%ED%99%94]]
 - [[✒️ Pagination(Offset vs Cursor)|https://github.com/boostcampwm2025/web14-B4/wiki/%5B%EA%B0%9C%EB%85%90%EC%A0%95%EB%A6%AC%5D-Pagination(Offset-vs-Cursor)]]
+- [[✒️ 토큰 관리 방식|https://github.com/boostcampwm2025/web14-B4/wiki/%F0%9F%94%90-%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EC%8B%9D]] 
 - [[✒️ Guard & Decorator를 활용한 유연한 인증 아키텍처 설계 |https://github.com/boostcampwm2025/web14-B4/wiki/Guard-&-Decorator%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%9C%A0%EC%97%B0%ED%95%9C-%EC%9D%B8%EC%A6%9D-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84]]
 ---
 
