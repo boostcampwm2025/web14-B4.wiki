@@ -12,7 +12,7 @@
 - [[🧰 개발 환경 세팅|https://github.com/boostcampwm2025/web14-B4/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85]]
 - [[🚀 CI/CD 파이프라인|https://github.com/boostcampwm2025/web14-B4/wiki/GitHub-Actions-%EA%B8%B0%EB%B0%98-CI-CD-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C]]
 - [[☁️ 인프라 아키텍처|https://github.com/boostcampwm2025/web14-B4/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98]]
-- [[🔧 시스템 아키텍처|https://github.com/boostcampwm2025/web14-B4/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98]]
+- [[🔧 시스템 아키텍처|https://github.com/boostcampwm2025/web14-B4/wiki/%F0%9F%94%A7-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98]]
 - [[💾 ERD 설계|https://github.com/boostcampwm2025/web14-B4/wiki/ERD-%EC%84%A4%EA%B3%84]]
 - [[📄 API 명세서|https://github.com/boostcampwm2025/web14-B4/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C]]
 - [[👥 네이버 OAuth |https://github.com/boostcampwm2025/web14-B4/wiki/%EB%84%A4%EC%9D%B4%EB%B2%84-OAuth]]   
