@@ -1474,7 +1474,7 @@ Response
 # 📢 feedback
 
 ## `POST /feedback`
-- 개요: AI 피드백 생성
+- 개요: AI 피드백을 생성한다.
 
 <details><summary>상세 내용</summary>
 
@@ -1624,6 +1624,35 @@ Response
 
 
 ## `GET feedback/:solvedQuizId`  
+- 개요: 피드백 결과를 조회한다.
+
+<details><summary>상세 내용</summary>
+
+<html>
+<body>
+<!--StartFragment--><h1>설명</h1>
+<ul>
+<li>AI가 생성한 말하기 연습 피드백 결과를 조회하는 API입니다.</li>
+<li>로그인 사용자 또는 게스트 사용자 모두 사용할 수 있으며, 본인이 풀이한 퀴즈의 피드백만 조회할 수 있습니다.</li>
+<li>게스트 사용자의 경우 쿠키 기반으로 사용자를 식별합니다 (24시간 유효)</li>
+</ul>
+<h1>1. Request</h1>
+<h3>요청 URL</h3>
+<ul>
+<li><code>GET</code> : <code>/feedback/:solvedQuizId</code></li>
+</ul>
+<h3>요청 헤더</h3>
+
+항목 | 값
+-- | --
+Authorization | Bearer {accessToken} (선택, 로그인 사용자)
+Cookie | guest_user_id={uuid} (게스트 사용자 자동 설정)
+
+
+<!-- notionvc: 21897ed2-d16c-4d61-a38b-2f8569228ddb --><!--EndFragment-->
+</body>
+</html>
+</details>
 ---
 
 # 👥 auth
