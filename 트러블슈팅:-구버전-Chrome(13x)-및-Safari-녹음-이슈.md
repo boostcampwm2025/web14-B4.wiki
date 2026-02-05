@@ -1,4 +1,6 @@
-- 관련 PR: [#201](https://github.com/boostcampwm2025/web14-B4/pull/201) 참고
+- 관련 PR:
+  - [#201](https://github.com/boostcampwm2025/web14-B4/pull/201) 참고
+  - [#253](https://github.com/boostcampwm2025/web14-B4/pull/253) 참고
 
 ## 1️⃣ 오류 내용
 
@@ -59,3 +61,24 @@
 - 13x Chrome 및 Safari 녹음 파일 STT 변환 정상 처리
 - 세부 내용 및 상세 의사결정 방향은 관련 PR [#201](https://github.com/boostcampwm2025/web14-B4/pull/201) 참고
 - 추후 네이버웨일, 파이어폭스 등 다른 브라우저도 테스트하여 대응 예정
+
+---
+
+## 5️⃣ 이후 변경사항(2026.02.05) - 녹음 포맷 WAV 통일
+
+### 의사 결정 배경
+- 기존 WebM 기반 녹음 방식에서는 재생바에 녹음 시간이 정상적으로 표시되지 않는 문제 발생(WAV 파일은 정상 표시) (관련 이슈 [#223](https://github.com/boostcampwm2025/web14-B4/issues/223) 참고)
+- 해당 현상은 MediaRecorder로 생성된 WebM 파일에 `duration` 등 메타데이터가 누락되거나 부정확하게 기록되는 버그로 추정됨
+- 브라우저별 WebM 처리 차이를 개별적으로 보완하는 방식은 지속적인 유지보수 비용과 예외 처리를 증가시킬 가능성이 높다고 판단하여,
+- 모든 브라우저에서 동일한 포맷으로 녹음 방식을 통일함
+
+### 적용 내용
+- 녹음 포맷을 WAV (mono, 16kHz) 로 통일
+- 모든 브라우저에서 RecordRTC 기반 WAV 녹음 사용
+- 관련 PR [#253](https://github.com/boostcampwm2025/web14-B4/pull/253) 참고
+
+### 결정 근거
+- WAV 포맷은 메타데이터 구조가 명확하여 재생 시간 표시가 안정적
+- CLOVA Speech에서 공식적으로 지원하는 포맷
+- 최대 녹음 시간(3분) 기준 파일 크기 증가가 서버 처리 가능 범위
+- 브라우저/버전별 분기 제거로 입력 데이터 일관성 및 유지보수성 향상
