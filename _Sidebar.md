@@ -50,7 +50,7 @@
 - [[🧾 4주차 발표 자료|https://drive.google.com/file/d/1Mt5ztX8qV4ptu2CbnjheSDeOQNtJVsTT/view?usp=sharing]]  
 - [[🧾 5주차 발표 자료|https://drive.google.com/file/d/1AHp0MWuxSQEQsVzCwGwHtG6yeopuawJE/view?usp=drive_link]]  
 - [[🧾 6주차 발표 자료|https://drive.google.com/file/d/1yvYvvG9c-wN1vgQ_FbcSMbQx5iS2mcBM/view?usp=sharing]]  
-- [[🧾 7주차 발표 자료|]]  
+- [[🧾 7주차 발표 자료|https://drive.google.com/file/d/1QCEPQDyE7juKDLm9XjvfFB2zFQt716Ue/view?usp=sharing]]  
 
 ### 👬 팀회고
 - [[📝 2주차 팀회고 | https://github.com/boostcampwm2025/web14-B4/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-%E2%80%90-2%EC%A3%BC%EC%B0%A8]]
