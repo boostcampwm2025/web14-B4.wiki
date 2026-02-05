@@ -28,7 +28,7 @@
 - [[✒️ 토큰 관리 방식|https://github.com/boostcampwm2025/web14-B4/wiki/%F0%9F%94%90-%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EC%8B%9D]] 
 - [[✒️ Guard & Decorator를 활용한 유연한 인증 아키텍처 설계 |https://github.com/boostcampwm2025/web14-B4/wiki/Guard-&-Decorator%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%9C%A0%EC%97%B0%ED%95%9C-%EC%9D%B8%EC%A6%9D-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84]]  
 - [[✒️ Redis 도입|https://github.com/boostcampwm2025/web14-B4/wiki/Redis-%EB%8F%84%EC%9E%85]]
-- [[✒️ 왜 PostgreSQL인가? |https://github.com/boostcampwm2025/web14-B4/wiki/%EC%99%9C-PostgreSQ%EC%9D%B8%EA%B0%80%3F]]  
+- [[✒️ 왜 PostgreSQL인가? |https://github.com/boostcampwm2025/web14-B4/wiki/%EC%99%9C-PostgreSQL%EC%9D%B8%EA%B0%80%3F]]  
 - [[✒️ 왜 Next.js를 사용했는가? | ]]  
 
 ---
