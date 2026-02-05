@@ -56,7 +56,7 @@ RT 저장소에 필요한 요건을 정리하면 이렇다.
 RT의 데이터 구조는 단순하다. `RT:{uuid}` 키에 JWT 문자열을 저장하고, 7일 후 자동 삭제되면 된다. RDB의 테이블과 스키마는 이 용도에 오버스펙이다.  
 
 ```typescript
-// 실제 사용 코드 - 이게 전부다
+// 실제 사용 코드 
 await this.redisClient.set(`RT:${uuid}`, refreshToken, 'EX', REFRESH_TOKEN_TTL); // 저장
 await this.redisClient.get(`RT:${uuid}`);  // 조회
 await this.redisClient.del(`RT:${uuid}`);  // 삭제 (로그아웃)
