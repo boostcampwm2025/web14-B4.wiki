@@ -88,7 +88,7 @@ CS 뽁뽁을 함께 기획하고 개발하며 서로의 “Why”를 끊임없�
 
 <td align="center">
 <b>☕️카페에서 회의하기</b><br/>
-<img src="https://github.com/user-attachments/assets/5ff21c81-9b55-4e0b-beba-f02f38b06855" width="600" height="600"/>
+<img src="https://github.com/user-attachments/assets/a9e67674-4964-469d-a3b7-577beb515481" width="600"/>
 </td>
 </tr>
 </table>
