@@ -20,7 +20,7 @@ CS 뽁뽁은 개발자로서의 성장을 고민하며 던졌던 본질적인 �
 
 <br />
 
-## 💡 Our Philosophy: 우리가 지키고자 한 원칙
+## 💡 B4의 철학 : 우리가 지키고자 한 원칙
 #### 지식의 내재화
 
 - 사용자에게 '설명하는 경험'을 제공하듯, 우리도 우리가 쓴 코드를 서로에게 완벽히 설명할 수 있을 때 비로소 배포합니다.  
@@ -47,13 +47,31 @@ CS 뽁뽁을 함께 기획하고 개발하며 서로의 “Why”를 끊임없�
 
 ## 🍂 우리가 함께 고민한 순간들
 
-### 첫 아이스브레이킹  
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/c2bcbc07-a407-4514-bc30-ef98d46cdf6d" />  
+<table>
+<tr>
+<td align="center">
+<b>첫 아이스브레이킹</b><br/>
+<img src="https://github.com/user-attachments/assets/c2bcbc07-a407-4514-bc30-ef98d46cdf6d" width="600"/>
+</td>
 
-### 아이디어 구체화  
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/6e28c93d-55fd-455b-b9ae-3b94daf21d34" />  
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/874ef39a-f311-4d94-994d-98a07dd66be8" />  
+<td align="center">
+<b>아이디어 구체화</b><br/>
+<img src="https://github.com/user-attachments/assets/6e28c93d-55fd-455b-b9ae-3b94daf21d34" width="600"/>
+</td>
+</tr>
+</table>
 
-### CS 뽁뽁 페이지 스케치  
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/292be136-4139-411f-86c7-6638c09c43ce" />
+<table>
+<tr>
+<td align="center">
+<b>공정한 분업</b><br/>
+<img src="https://github.com/user-attachments/assets/77f60201-c5cd-4116-b3ff-4da99e368e4b" width="500" />
+</td>
+
+<td align="center">
+<b>CS 뽁뽁 페이지 스케치</b><br/>
+<img src="https://github.com/user-attachments/assets/292be136-4139-411f-86c7-6638c09c43ce" width="600"/>
+</td>
+</tr>
+</table>
 
