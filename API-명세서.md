@@ -1745,6 +1745,88 @@ curl -X GET "https://api.example.com/feedback/1" \
 
 </details>
 
+## `/feedback/[solvedQuizId]/speech-text`
+- 개요: 메인 퀴즈에서 답변 텍스트를 조회합니다. 
+
+
+<details><summary>상세 내용</summary>
+
+# 설명
+
+- 사용자가 말하기 연습에서 답변한 텍스트를 조회하는 API입니다.
+- 로그인 사용자 또는 게스트 사용자 모두 사용할 수 있으며, 본인의 풀이 기록만 조회할 수 있습니다.
+- 게스트 사용자의 경우 쿠키 기반으로 사용자를 식별합니다 .
+
+# 1. Request
+
+### 요청 URL
+
+- `GET` : `/feedback/:solvedQuizId/speech-text`
+
+### 요청 헤더
+
+| 항목 | 값 |
+| --- | --- |
+| Authorization | `Bearer {accessToken}` (선택, 로그인 사용자) |
+| Cookie | `guest_user_id={uuid}` (게스트 사용자 자동 설정) |
+
+### Path Parameters
+
+| 필드명 | 타입 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| solvedQuizId | number | O | 조회할 말하기 연습 결과 ID |
+
+---
+
+## Request Body (필요 시)
+
+- 없음
+
+### 요청 예시
+
+```bash
+# 로그인 사용자
+curl -X GET "https://api.example.com/feedback/1/speech-text" \
+  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIs..."
+
+# 게스트 사용자
+curl -X GET "https://api.example.com/feedback/1/speech-text" \
+  -b "guest_user_id=550e8400-e29b-41d4-a716-446655440000"
+```
+
+---
+
+# 2. Response
+
+## Response Body
+
+| 필드명 | 타입 | 설명 |
+| --- | --- | --- |
+| speechText | string | 사용자가 답변한  텍스트  |
+
+---
+
+## 정상 응답 (200)
+
+```json
+{
+  "speechText": "TCP 3-way handshake는 클라이언트와 서버 간 연결을 수립하는 과정입니다. 
+   먼저 클라이언트가 SYN 패킷을 보내고, 서버가 SYN-ACK로 응답한 뒤, 클라이언트가 ACK를 보내면 연결이 수립됩니다."
+}
+```  
+
+---
+
+## 에러 케이스
+
+| HTTP 상태 코드 | 에러 메시지 | 설명 |
+| --- | --- | --- |
+| 400 | 요청 데이터 형식이 올바르지 않습니다. | `solvedQuizId`가 숫자가 아닌 경우 |
+| 404 | 해당 말하기 연습 결과 기록을 찾을 수 없습니다. | 해당 ID의 풀이 기록이 없거나, 본인의 기록이 아닌 경우 |
+| 500 | 서버 내부 처리 중 예상치 못한 오류가 발생했습니다. | 서버 내부 오류 |
+
+</details>
+
 ---
 
 # 👥 auth
