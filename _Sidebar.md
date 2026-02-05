@@ -18,7 +18,7 @@
 - [[👥 네이버 OAuth |https://github.com/boostcampwm2025/web14-B4/wiki/%EB%84%A4%EC%9D%B4%EB%B2%84-OAuth]]   
 - [[🎤 말하기연습(메인퀴즈) 처리 흐름 |https://github.com/boostcampwm2025/web14-B4/wiki/%EB%A7%90%ED%95%98%EA%B8%B0-%EC%97%B0%EC%8A%B5(%EB%A9%94%EC%9D%B8-%ED%80%B4%EC%A6%88)-%EC%B2%98%EB%A6%AC-%ED%9D%90%EB%A6%84]]
 ---
-### 📚 기술문서
+### 📚 기술문서 
 - [[✒️ 런타임 타입 안정성 확보를 위한 Zod 도입|https://github.com/boostcampwm2025/web14-B4/wiki/%EB%9F%B0%ED%83%80%EC%9E%84-%ED%83%80%EC%9E%85-%EC%95%88%EC%A0%95%EC%84%B1-%ED%99%95%EB%B3%B4%EB%A5%BC-%EC%9C%84%ED%95%9C-Zod-%EB%8F%84%EC%9E%85]]
 - [[✒️ 불필요한 API 호출을 줄이기 위한 캐시 도입 |https://github.com/boostcampwm2025/web14-B4/wiki/Next-%EC%BA%90%EC%8B%B1%EC%9C%BC%EB%A1%9C-API---DB-%EC%9A%94%EC%B2%AD-%ED%9A%9F%EC%88%98-%EC%A4%84%EC%9D%B4%EA%B8%B0]]
 - [[✒️ tb_solved_quiz 테이블에 solvedState 컬럼 추가|https://github.com/boostcampwm2025/web14-B4/wiki/tb_solved_quiz-%ED%85%8C%EC%9D%B4%EB%B8%94%EC%97%90-solvedState-%EC%BB%AC%EB%9F%BC-%EC%B6%94%EA%B0%80]]
