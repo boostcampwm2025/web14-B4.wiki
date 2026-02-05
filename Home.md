@@ -48,10 +48,12 @@ CS 뽁뽁을 함께 기획하고 개발하며 서로의 “Why”를 끊임없�
 ## 🍂 우리가 함께 고민한 순간들
 
 ### 첫 아이스브레이킹  
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/c2bcbc07-a407-4514-bc30-ef98d46cdf6d" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/c2bcbc07-a407-4514-bc30-ef98d46cdf6d" />  
+
 ### 아이디어 구체화  
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/6e28c93d-55fd-455b-b9ae-3b94daf21d34" />
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/874ef39a-f311-4d94-994d-98a07dd66be8" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/6e28c93d-55fd-455b-b9ae-3b94daf21d34" />  
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/874ef39a-f311-4d94-994d-98a07dd66be8" />  
+
 ### CS 뽁뽁 페이지 스케치  
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/292be136-4139-411f-86c7-6638c09c43ce" />
 
