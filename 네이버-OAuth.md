@@ -66,5 +66,5 @@ Refresh Token을 Redis에 저장함으로써 로그아웃 또는 탈취 상황�
 - 로그인 유저와 동일하게 `tb_user` 테이블에 저장되지만 provider 컬럼에 'GUEST'로 기록  
 - 게스트 유저가 나중에 OAuth 로그인을 진행하면 기존 게스트용 쿠키를 명시적으로 삭제  
 
-
+[토큰 관리 방식은 해당 문서를 참고](https://github.com/boostcampwm2025/web14-B4/wiki/%F0%9F%94%90-%ED%86%A0%ED%81%B0-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EC%8B%9D)   
 
