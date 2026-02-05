@@ -75,3 +75,32 @@ CS 뽁뽁을 함께 기획하고 개발하며 서로의 “Why”를 끊임없�
 </tr>
 </table>
 
+
+### 🙌🏻 드디어 오프라인 !!!
+
+<table>
+<tr>
+<td align="center">
+<b>🍔점심식사</b><br/>
+<img src="https://github.com/user-attachments/assets/0f0bb9c9-988c-470c-85fe-ec77561b495f" width="600"/>
+
+</td>
+
+<td align="center">
+<b>☕️카페에서 회의하기</b><br/>
+<img src="https://github.com/user-attachments/assets/5ff21c81-9b55-4e0b-beba-f02f38b06855" width="600" height="600"/>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b>🍗저녁회식</b><br/>
+<img src="https://github.com/user-attachments/assets/34ceec3a-a4da-4310-9a43-a6918dcc1a68" width="600" height="600"/>
+</td>
+</tr>
+</table>
+
+
+
