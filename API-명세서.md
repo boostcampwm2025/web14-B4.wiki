@@ -1473,7 +1473,8 @@ Response
 
 # 📢 feedback
 
-## `POST /feedback`
+## `POST /feedback` 
+
 - 개요: AI 피드백을 생성한다.
 
 <details><summary>상세 내용</summary>
@@ -1620,39 +1621,130 @@ Response
 ---
 
 ## 에러 케이스
+
 </details>
 
 
 ## `GET feedback/:solvedQuizId`  
+
 - 개요: 피드백 결과를 조회한다.
 
 <details><summary>상세 내용</summary>
 
-<html>
-<body>
-<!--StartFragment--><h1>설명</h1>
-<ul>
-<li>AI가 생성한 말하기 연습 피드백 결과를 조회하는 API입니다.</li>
-<li>로그인 사용자 또는 게스트 사용자 모두 사용할 수 있으며, 본인이 풀이한 퀴즈의 피드백만 조회할 수 있습니다.</li>
-<li>게스트 사용자의 경우 쿠키 기반으로 사용자를 식별합니다 (24시간 유효)</li>
-</ul>
-<h1>1. Request</h1>
-<h3>요청 URL</h3>
-<ul>
-<li><code>GET</code> : <code>/feedback/:solvedQuizId</code></li>
-</ul>
-<h3>요청 헤더</h3>
+# 설명
 
-항목 | 값
--- | --
-Authorization | Bearer {accessToken} (선택, 로그인 사용자)
-Cookie | guest_user_id={uuid} (게스트 사용자 자동 설정)
+- AI가 생성한 말하기 연습 피드백 결과를 조회하는 API입니다.
+- 로그인 사용자 또는 게스트 사용자 모두 사용할 수 있으며, 본인이 풀이한 퀴즈의 피드백만 조회할 수 있습니다.
+- 게스트 사용자의 경우 쿠키 기반으로 사용자를 식별합니다 (24시간 유효)
+
+# 1. Request
+
+### 요청 URL
+
+- `GET` : `/feedback/:solvedQuizId`
+
+### 요청 헤더
+
+| 항목 | 값 |
+| --- | --- |
+| Authorization | `Bearer {accessToken}` (선택, 로그인 사용자) |
+| Cookie | `guest_user_id={uuid}` (게스트 사용자 자동 설정) |
+
+### **Path Parameters**
+
+| 필드명 | 타입 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| solvedQuizId | number | O | 조회할 피드백 결과 ID |
+
+---
+
+## Request Body (필요 시)
+
+| 필드명 | 타입 | 필수 | 설명 |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+### 요청 예시
+
+```bash
+# 로그인 사용자
+curl -X GET "https://api.example.com/feedback/1" \
+  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIs..."
+
+# 게스트 사용자
+curl -X GET "https://api.example.com/feedback/1" \
+  -b "guest_user_id=550e8400-e29b-41d4-a716-446655440000"
+```
+
+---
+
+# 2. Response
+
+## Response Body
+
+| 필드명 | 타입 | 설명 |
+| --- | --- | --- |
+| solvedQuizDetail | object | 퀴즈 상세 정보 |
+| solvedQuizDetail.mainQuizId | number | 메인 퀴즈 ID |
+| solvedQuizDetail.quizCategory | string | 퀴즈 카테고리 |
+| solvedQuizDetail.title | string | 퀴즈 제목 |
+| solvedQuizDetail.content | string | 퀴즈 내용 |
+| solvedQuizDetail.keywords | QuizKeyword[] | 퀴즈 키워드 목록 |
+| solvedQuizDetail.difficultyLevel | string | 난이도 (`상` / `중` / `하`) |
+| solvedQuizDetail.userChecklistProgress | object | 체크리스트 진행 상황 |
+| solvedQuizDetail.userChecklistProgress.checklistCount | number | 전체 체크리스트 항목 수 |
+| solvedQuizDetail.userChecklistProgress.checkedCount | number | 체크한 항목 수 |
+| solvedQuizDetail.importance | string | 중요도 (`HIGH` / `NORMAL` / `LOW`) |
+| aiFeedbackResult | object | AI 피드백 결과 (JSON) |
+
+---
+
+## 정상 응답 (200)
+
+```json
+{
+  "solvedQuizDetail": {
+    "mainQuizId": 1,
+    "quizCategory": "NETWORK",
+    "title": "TCP 3-way handshake에 대해 설명하세요",
+    "content": "TCP 연결 수립 과정인 3-way handshake의 각 단계를 설명하세요.",
+    "keywords": [
+      { "keyword": "SYN" },
+      { "keyword": "ACK" },
+      { "keyword": "3-way handshake" }
+    ],
+    "difficultyLevel": "중",
+    "userChecklistProgress": {
+      "checklistCount": 3,
+      "checkedCount": 2
+    },
+    "importance": "HIGH"
+  },
+  "aiFeedbackResult": {
+    "score": 85,
+    "summary": "TCP 3-way handshake의 핵심 개념을 잘 설명하였습니다.",
+    "strengths": ["SYN, ACK 플래그의 역할을 정확히 설명"],
+    "improvements": ["TIME_WAIT 상태에 대한 추가 설명 필요"]
+  }
+}
+
+```
+
+---
+
+## 에러 케이스
+
+| HTTP 상태 코드 | 에러 메시지 | 설명 |
+| --- | --- | --- |
+| 400 | 요청 데이터 형식이 올바르지 않습니다. | `solvedQuizId`가 숫자가 아닌 경우 |
+| 404 | 해당 말하기 연습 결과 기록을 찾을 수 없습니다. | 해당 ID의 풀이 기록이 없거나, 본인의 기록이 아니거나, AI 피드백이 아직 생성되지 않은 경우 |
+| 404 | 해당 말하기 연습을 찾을 수 없습니다. | 연관된 메인 퀴즈를 찾을 수 없는 경우 |
+| 404 | 해당 유저를 찾을 수 없습니다. | 사용자 정보를 찾을 수 없는 경우 |
+| 500 | 서버 내부 처리 중 예상치 못한 오류가 발생했습니다. | 서버 내부 오류 |
 
 
-<!-- notionvc: 21897ed2-d16c-4d61-a38b-2f8569228ddb --><!--EndFragment-->
-</body>
-</html>
 </details>
+
 ---
 
 # 👥 auth
