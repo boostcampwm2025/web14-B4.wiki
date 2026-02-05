@@ -848,7 +848,106 @@ GET /quizzes/aggregations?difficulty=상
 ```
 </details>
 
-## `GET /quizzes/:id`  
+## `GET /quizzes/{mainQuizId}`
+
+- 개요: 메인 퀴즈의 상세 정보를 조회한다.  
+
+<details><summary>상세 내용</summary>
+
+# 설명
+
+- 특정 퀴즈의 상세 정보를 조회하는 API입니다.
+- 인증 없이 누구나 사용할 수 있는 공개 API입니다.
+
+# 1. Request
+
+### 요청 URL
+
+- `GET` : `/quizzes/:id`
+
+### 요청 헤더
+
+| 항목 | 값 |
+| --- | --- |
+| - | 인증 불필요 (Public) |
+
+### Path Parameters
+
+| 필드명 | 타입 | 필수 | 설명 |
+| --- | --- | --- | --- |
+| id | number | O | 조회할 메인 퀴즈 ID |
+
+---
+
+## Request Body (필요 시)
+
+- 없음
+
+### 요청 예시
+
+```bash
+curl -X GET "https://api.example.com/quizzes/1"
+```
+
+---
+
+# 2. Response
+
+## Response Body
+
+| 필드명 | 타입 | 설명 |
+| --- | --- | --- |
+| mainQuizId | number | 메인 퀴즈 ID |
+| title | string | 퀴즈 제목 |
+| content | string | 퀴즈 내용 |
+| hint | string | null | 퀴즈 힌트 |
+| difficultyLevel | string | 난이도 (`상` / `중` / `하`) |
+| quizCategory | object | 카테고리 정보 |
+| quizCategory.quizCategoryId | number | 카테고리 ID |
+| quizCategory.name | string | 카테고리 이름 |
+| checklistItems | array | 체크리스트 항목 목록 |
+
+---
+
+## 정상 응답 (200)
+
+```json
+{
+  "mainQuizId": 1,
+  "title": "TCP 3-way handshake에 대해 설명하세요",
+  "content": "TCP 연결 수립 과정인 3-way handshake의 각 단계를 설명하세요.",
+  "hint": "SYN, SYN-ACK, ACK 순서를 생각해보세요.",
+  "difficultyLevel": "중",
+  "quizCategory": {
+    "quizCategoryId": 1,
+    "name": "네트워크"
+  },
+  "checklistItems": [
+    {
+      "checklistItemId": 1,
+      "content": "SYN 패킷의 역할을 설명했는가",
+      "sortOrder": 1
+    },
+    {
+      "checklistItemId": 2,
+      "content": "ACK 패킷의 역할을 설명했는가",
+      "sortOrder": 2
+    }
+  ]
+}
+
+```
+
+---
+
+## 에러 케이스
+
+| HTTP 상태 코드 | 에러 메시지 | 설명 |
+| --- | --- | --- |
+| 400 | Validation failed (numeric string is expected) | `id`가 숫자가 아닌 경우 (`ParseIntPipe`) |
+| 404 | 퀴즈를 찾을 수 없습니다. | 해당 ID의 퀴즈가 존재하지 않는 경우 |
+
+</details> 
 
 ## `GET /quizzes/{mainQuizId}/multiple-choices`
 - 개요: 말하기 퀴즈와 연관된 객관식 퀴즈 내용을 조회한다.
@@ -2318,3 +2417,92 @@ Cookie: username=%EB%B0%95%ED%98%9C%EB%A...;
 ## 에러 케이스
 Refresh Token이 없거나 만료된 경우에도 로그아웃은 항상 성공하도록 설계했습니다.    
 </details> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
