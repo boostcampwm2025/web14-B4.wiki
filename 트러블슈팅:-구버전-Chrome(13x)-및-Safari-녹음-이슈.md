@@ -84,4 +84,4 @@
 - 브라우저/버전별 분기 제거로 입력 데이터 일관성 및 유지보수성 향상
 
 ### 5-4. 기타
-- 네이버웨일 브라우저 CLOVA speech 정상 처리 테스트 완료
+- 최신 버전 edge, chrome(13x 버전 포함), safari, NAVER whale 브라우저 CLOVA speech 정상 처리 테스트 완료
