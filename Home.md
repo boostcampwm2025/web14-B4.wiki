@@ -47,7 +47,7 @@ CS 뽁뽁을 함께 기획하고 개발하며 서로의 “Why”를 끊임없�
 
 ## 🍂 함께 만들어온 여정
 
-<table>
+<table align="center"> 
 <tr>
 <td align="center">
 <b>첫 아이스브레이킹</b><br/>
@@ -61,7 +61,7 @@ CS 뽁뽁을 함께 기획하고 개발하며 서로의 “Why”를 끊임없�
 </tr>
 </table>
 
-<table>
+<table align="center"> 
 <tr>
 <td align="center">
 <b>공정한 분업</b><br/>
@@ -78,7 +78,7 @@ CS 뽁뽁을 함께 기획하고 개발하며 서로의 “Why”를 끊임없�
 
 ### 🙌🏻 드디어 오프라인 !!!
 
-<table>
+<table align="center"> 
 <tr>
 <td align="center">
 <b>🍔점심식사</b><br/>
@@ -93,7 +93,7 @@ CS 뽁뽁을 함께 기획하고 개발하며 서로의 “Why”를 끊임없�
 </tr>
 </table>
 
-<table>
+<table align="center"> 
 <tr>
 <td align="center">
 <b>🍗저녁회식</b><br/>
