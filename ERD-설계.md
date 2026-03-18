@@ -70,3 +70,30 @@
 
 ## 3.2 tb_solved_quiz 테이블에 solvedState 컬럼 추가
 - 관련 내용은 [해당문서](https://github.com/boostcampwm2025/web14-B4/wiki/tb_solved_quiz-%ED%85%8C%EC%9D%B4%EB%B8%94%EC%97%90-solvedState-%EC%BB%AC%EB%9F%BC-%EC%B6%94%EA%B0%80)를 참고해주세요.
+
+## 3.3 테이블 분리 근거
+
+### TB_QUIZ_KEYWORDS 분리
+**분리한 이유**  
+- AI가 사용자 답변에서 키워드 언급 여부를 피드백하는 흐름에서, 키워드마다 개념 설명(`DESCRIPTION`)이 필요했으나 퀴즈 테이블에 컬럼을 추가하면 퀴즈 원본 행을 직접 수정해야 함  
+- 동일한 키워드(예: `스레드`)가 여러 퀴즈에 중복 저장되는 비효율 발생  
+- 키워드 수정 시 해당 키워드를 참조하는 모든 퀴즈 행을 찾아 수정해야 하는 문제  
+
+**`TB_MAIN_QUIZ` ←(1:N)→ `TB_QUIZ_KEYWORDS`**
+
+키워드 테이블을 분리해 키워드별 개념 설명을 독립적으로 관리하고, 키워드 수정이 퀴즈 원본에 영향을 주지 않는 구조로 변경  
+
+---
+
+### TB_CHECKLIST_ITEM / TB_USER_CHECKLIST_PROGRESS 분리
+
+**분리한 이유**  
+- 체크리스트 항목이 늘어날 때마다 `CHECKLIST_N`, `CHECKLIST_N_CHECKED` 컬럼이 계속 추가되는 비효율적인 구조가 될 것  
+- 풀이 기록 1개에 체크리스트 항목 여러 개가 대응되는 1:N 관계임에도 하나의 테이블에 저장  
+- AI 피드백 페이지에서 체크 현황만 표시하면 되는데, `SPEECH_TEXT`, `AI_FEEDBACK` 등 풀이 기록 전체를 함께 조회해야함  
+
+**`TB_MAIN_QUIZ ←(1:N)→ TB_CHECKLIST_ITEM ←(1:N)→ TB_USER_CHECKLIST_PROGRESS`**
+
+- `TB_CHECKLIST_ITEM`: 퀴즈별 체크리스트 항목 정의
+- `TB_USER_CHECKLIST_PROGRESS`: 사용자별 항목 체크 상태
+- 체크리스트 항목(`TB_CHECKLIST_ITEM`)과 체크 상태(`TB_USER_CHECKLIST_PROGRESS`)를 분리해 항목 추가·변경이 풀이 기록에 영향을 주지 않고, 체크 현황만 독립적으로 조회할 수 있는 구조로 관리  
